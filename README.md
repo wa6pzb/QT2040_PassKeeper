@@ -73,4 +73,4 @@ Because holding `BOOT` *before* plugging in triggers the RP2040's hardware `RPI-
 ---
 
 ## Security Disclaimer
-The RP2040 microcontroller does not feature hardware-encrypted flash storage. While `boot.py` hides the `CIRCUITPY` drive from casual inspection over USB, physical access to the flash chip or entering Safe Mode can expose `code.py` in plain text. For higher security, consider adding a button-sequence PIN lock in `code.py` or pairing the board with a hardware crypto co-processor (such as the Adafruit ATECC608) over STEMMA QT.
+The RP2040 microcontroller does not feature hardware-encrypted flash storage. While `boot.py` hides the `CIRCUITPY` drive from casual inspection over USB, physical access to the flash chip or entering Safe Mode can expose `code.py` in plain text.
