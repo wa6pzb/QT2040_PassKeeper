@@ -15,7 +15,7 @@ A DIY hardware password dongle built with **CircuitPython** for the **Adafruit T
 
 ## Hardware & Software Requirements
 * **Board:** Adafruit Trinkey QT2040 (or any RP2040 board with a button and NeoPixel)
-* **Firmware:** [CircuitPython](https://circuitpython.org) (8.x or 9.x)
+* **Firmware:** [CircuitPython](https://circuitpython.org) (11.x)
 * **Libraries:** From the [Adafruit CircuitPython Library Bundle](https://circuitpython.org), copy the following into `/CIRCUITPY/lib/`:
   * `adafruit_hid/` (folder)
   * `neopixel.mpy`
